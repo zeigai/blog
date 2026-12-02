@@ -10,6 +10,7 @@ tags:
   - market-analysis
   - investor-sentiment
   - trading-psychology
+  - financial-markets
 pubDate: 2026-12-02
 status: draft
 imageSource: original
