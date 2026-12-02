@@ -32,4 +32,10 @@ Expectations. Markets look ahead. Prices often reflect what investors expect to 
 
 News. Economic data, central bank decisions, company results and geopolitical events all shape how investors see the outlook. The tone of coverage matters too: the same event can be reported in ways that feel reassuring or alarming. 
 
-Collective behaviour. Investors watch each other. When many people buy or sell at once, others often follow, either because they believe the crowd knows something or because  they fear being left behind. This herd behaviour can push prices further than fundamentals alone would justify, in both directions.
+Collective behaviour. Investors watch each other. When many people buy or sell at once, others often follow, either because they believe the crowd knows something or because  they fear being left behind. This herd behaviour can push prices further than fundamentals alone would justify, in both directions. 
+
+Hoe traders measure sentiment 
+
+Sentiment cannot be observed directly, so traders rely on indicators that capture parts of it. 
+
+The VIX. The Cboe Volatility Index measures the 30-day expected volatility of the S&amp;P 500, calculated from S&amp;P 500 option prices.
