@@ -22,4 +22,14 @@ Prices do not move on data alone. The same economic report can lift a market one
 
 Market sentiment is the overall attitude of investors towards a market or an asset: whether they are broadly optimistic or pessimistic, confident or fearful. When sentiment towards an asset is positive, it is often described as bullish, when negative, it is described as bearish. Across broader financial markets, a "risk-on" environment generally reflects greater willingness to take risk, while "risk-of" environment  reflects a preference for perceived safer assets. 
 
-Sentiment is not a fixed number, and it is not the same as fundamentals. But understanding it can help traders make sense of price moves that the data alone does not explain.
+Sentiment is not a fixed number, and it is not the same as fundamentals. But understanding it can help traders make sense of price moves that the data alone does not explain. 
+
+What drives market sentiment 
+
+Several factors shape market sentiment, including expectations, news and collective behaviour. 
+
+Expectations. Markets look ahead. Prices often reflect what investors expect to happen, not only what has already happened. That is why a strong data can still disappoint is the market expected something even stronger. 
+
+News. Economic data, central bank decisions, company results and geopolitical events all shape how investors see the outlook. The tone of coverage matters too: the same event can be reported in ways that feel reassuring or alarming. 
+
+Collective behaviour. Investors watch each other. When many people buy or sell at once, others often follow, either because they believe the crowd knows something or because  they fear being left behind. This herd behaviour can push prices further than fundamentals alone would justify, in both directions.
