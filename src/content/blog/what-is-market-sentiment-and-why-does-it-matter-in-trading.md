@@ -8,7 +8,8 @@ tags:
   - market-sentiment
   - trading-education
   - market-analysis
-  - nvestor-sentiment
+  - investor-sentiment
+  - trading-psychology
 pubDate: 2026-12-02
 status: draft
 imageSource: original
