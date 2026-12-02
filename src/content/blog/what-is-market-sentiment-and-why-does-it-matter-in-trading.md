@@ -6,6 +6,8 @@ description: >-
 category: market-analysis
 tags:
   - market-sentiment
+  - trading-education
+  - market-analysis
 pubDate: 2026-12-02
 status: draft
 imageSource: original
