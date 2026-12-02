@@ -11,6 +11,7 @@ tags:
   - investor-sentiment
   - trading-psychology
   - financial-markets
+  - zeig-ai
 pubDate: 2026-12-02
 status: draft
 imageSource: original
