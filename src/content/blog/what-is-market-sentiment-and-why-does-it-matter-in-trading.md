@@ -50,4 +50,10 @@ What the research says
 
 Academic research suggests that investor sentiment can be associated with short-term movements in market prices. In a widely cited 2007 study, Paul Tetlock measured the tone of a popular Wall Street Journal column and found that high media pessimism predicted downward pressure on market prices, followed by a reversion of fundamentals. Unusually high or low pessimism also predicting higher trading volume. 
 
-In other words, negative media sentiment can be associated with short-term downward pressure on stock prices, but those movements do not necessarily persist.
+In other words, negative media sentiment can be associated with short-term downward pressure on stock prices, but those movements do not necessarily persist. 
+
+The limits of sentiment 
+
+Sentiment is useful context, not a trading signal on its own. Markets can stay optimistic or pessimistic for longer than expected, and extreme readings do not tell you exactly when a trend will turn. 
+
+That is why sentiment works best alongside other analysis, such as technical levels, fundamentals and a clear view of your own risk.
