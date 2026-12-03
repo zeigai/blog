@@ -56,4 +56,14 @@ The limits of sentiment
 
 Sentiment is useful context, not a trading signal on its own. Markets can stay optimistic or pessimistic for longer than expected, and extreme readings do not tell you exactly when a trend will turn. 
 
-That is why sentiment works best alongside other analysis, such as technical levels, fundamentals and a clear view of your own risk.
+That is why sentiment works best alongside other analysis, such as technical levels, fundamentals and a clear view of your own risk. 
+
+Using sentiment in practice 
+
+For traders, sentiment is most useful as a way to understand the backdrop. Before taking a position, it helps to ask what the market currently expects, whether the latest news confirms or challenges that view, and how crowded the trade may already be. When sentiment and your analysis disagree, that is a reason to look more closely, not necessarily to act. 
+
+Where Zeig fits
+
+The insider, Zeig's dedicated news and sentiment specialist, helps traders understand the context behind market movements. Through a live news feed, sentiment analysis and conversational research, traders can explore how economic developments and market-moving headlines relate to the instruments they follow. 
+
+Rather than simply consuming more news, traders can investigate what it means, why it matters and how it relates to the broader market environment.
