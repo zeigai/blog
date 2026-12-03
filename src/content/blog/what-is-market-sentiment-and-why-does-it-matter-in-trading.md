@@ -40,4 +40,14 @@ Sentiment cannot be observed directly, so traders rely on indicators that captur
 
 The VIX. The Cboe Volatility Index measures the 30-day expected volatility of the S&amp;P 500, calculated from S&amp;P 500 option prices. It is often called the market's "fear gauge" and tends to rise when stocks fall. However, Cboe itself notes that the VIX is a measure of expected volatility, not a direct gauge of overall sentiment, so it should be read with that in mind. 
 
-Positioning data. The US Commodity Futures Trading Commission publishes the weekly Commitments of Traders ( COT) report, which breaks down positions held by different groups of traders in US futures markets. The data generally reflects positions
+Positioning data. The US Commodity Futures Trading Commission publishes the weekly Commitments of Traders ( COT) report, which breaks down positions held by different groups of traders in US futures markets. The data generally reflects positions as of Tuesday and is published on Friday. Traders use it to see whether large participants are learning long or short. 
+
+News and social media tone. Analysing the tone of headline and social media can show whether coverage of an asset is becoming more positive or negative. 
+
+Price action. Sharp price movements accompanied by high trading volume, or unexpected market reactions to positive or negative news, can provide clues about prevailing sentiment. 
+
+What the research says
+
+Academic research suggests that investor sentiment can be associated with short-term movements in market prices. In a widely cited 2007 study, Paul Tetlock measured the tone of a popular Wall Street Journal column and found that high media pessimism predicted downward pressure on market prices, followed by a reversion of fundamentals. Unusually high or low pessimism also predicting higher trading volume. 
+
+In other words, negative media sentiment can be associated with short-term downward pressure on stock prices, but those movements do not necessarily persist.
