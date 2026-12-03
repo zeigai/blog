@@ -14,6 +14,10 @@ tags:
   - zeig-ai
 pubDate: 2026-12-02
 status: draft
+coverImage: /blog/Untitled (1200 x 630 px)-18.png
+coverImageAlt: >-
+  A blue bull and purple bear facing each other against a financial candlestick
+  chart, representing bullish and bearish market sentiment in trading.
 imageSource: original
 imageApproved: true
 author: chloe
