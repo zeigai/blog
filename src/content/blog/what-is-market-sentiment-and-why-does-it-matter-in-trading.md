@@ -66,4 +66,10 @@ Where Zeig fits
 
 The insider, Zeig's dedicated news and sentiment specialist, helps traders understand the context behind market movements. Through a live news feed, sentiment analysis and conversational research, traders can explore how economic developments and market-moving headlines relate to the instruments they follow. 
 
-Rather than simply consuming more news, traders can investigate what it means, why it matters and how it relates to the broader market environment.
+Rather than simply consuming more news, traders can investigate what it means, why it matters and how it relates to the broader market environment. 
+
+The bottom line 
+
+Market sentiment reflects what investors expect, how they react to news and how they influence one another. It can explain moves the data alone does not, but it is not a forecast. 
+
+Zeig provides market analysis tools and does not provide investment advice. Trading leveraged products carries a high risk of loss.
