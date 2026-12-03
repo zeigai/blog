@@ -38,4 +38,6 @@ Hoe traders measure sentiment
 
 Sentiment cannot be observed directly, so traders rely on indicators that capture parts of it. 
 
-The VIX. The Cboe Volatility Index measures the 30-day expected volatility of the S&amp;P 500, calculated from S&amp;P 500 option prices. It is often called the market's "fear gauge" and tends to rise when stocks fall. However, Cboe itself notes that the VIX is a measure of expected volatility, not a direct gauge of overall sentiment, so it should be read with that in mind.
+The VIX. The Cboe Volatility Index measures the 30-day expected volatility of the S&amp;P 500, calculated from S&amp;P 500 option prices. It is often called the market's "fear gauge" and tends to rise when stocks fall. However, Cboe itself notes that the VIX is a measure of expected volatility, not a direct gauge of overall sentiment, so it should be read with that in mind. 
+
+Positioning data. The US Commodity Futures Trading Commission publishes the weekly Commitments of Traders ( COT) report, which breaks down positions held by different groups of traders in US futures markets. The data generally reflects positions
