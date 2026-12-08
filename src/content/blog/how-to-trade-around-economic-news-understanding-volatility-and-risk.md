@@ -53,4 +53,8 @@ Before the release: Do you know which announcements are scheduled for the instru
 
 During the release: Are you prepared for wider spreads and the possibility that orders fill at a different price than planned? Would a limit order suit your plan better than a market order? While limit orders provide greater control over execution prices, they may not be filled. 
 
-After the release: Has the market's reaction held, or is it reversing as traders digest the details? Does the outcome change your view, or only the short-term noise?
+After the release: Has the market's reaction held, or is it reversing as traders digest the details? Does the outcome change your view, or only the short-term noise? 
+
+Where Zeig fits 
+
+The insider, Zeig's news and sentiment specialist, helps traders follow market-moving news through a live feed and understand how headlines and economic developments relate to the instruments they trade. Traders can ask questions in plain language, such as what a rela
