@@ -12,7 +12,7 @@ tags:
   - trading-strategy
   - risk-management
 pubDate: 2026-12-08
-status: draft
+status: published
 coverImage: /blog/Untitled (1200 x 630 px)-20.png
 coverImageAlt: >-
   Economic calendar displaying key economic releases alongside an hourglass and
