@@ -6,6 +6,8 @@ description: >-
 category: market-analysis
 tags:
   - economic-news
+  - zeig-ai
+  - financial-markets
 pubDate: 2026-12-08
 status: draft
 imageSource: original
