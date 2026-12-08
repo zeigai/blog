@@ -34,7 +34,7 @@ The releases traders tend to watch most closely include inflation figures, emplo
 
 **It's the surprise that matters** 
 
-Markets rarely react to a number on its own. They reacts to how that number compares with what was expected. Before most major releases, economists publish forecasts, and the consensus forecast is often already reflected in prices. 
+Markets rarely react to a number on its own. They react to how that number compares with what was expected. Before most major releases, economists publish forecasts, and the consensus forecast is often already reflected in prices. 
 
 Research supports this. In a well-known study of US dollar exchange rates, Torben Andersen, Tim Bollerslev, Francis Diebold and Clara Vega found that announcement surprises, meaning the difference between expectations and the actual figure, produced sharp jumps in exchange rates. Releases that matched expectations has far less effect. Within the foreign exchange markets studied, the researches also found an asymmetric response: negative news surprises tended to have a greater impact than positive ones. 
 
