@@ -44,9 +44,9 @@ This is why a strong report can still send a market lower if investors expected 
 
 **Volatility can rise.** Prices can move sharply in both directions within seconds, sometimes reversing an initial move once the details are digested. 
 
-**Spreads can widen**. Liquidity providers may reduce the size of their quotes, withdraw liquidity or widen the gap between buying and selling prices while uncertainty is high. This can increase the cost of entering and existing positions. 
+**Spreads can widen**. Liquidity providers may reduce the size of their quotes, withdraw liquidity or widen the gap between buying and selling prices while uncertainty is high. This can increase the cost of entering and exiting positions. 
 
-**Orders may not fill where expected.** A standard stop-market order,  once triggered becomes a market order. As the US Financial Industry Regulatory Authority ( FINRA) warns in its guidance for US equity markets, during volatile conditions such orders may be executed at prices significantly above or below the stop price. A price can also move briefly, trigger a stop and then return to its earlier level. 
+**Orders may not fill where expected.** A standard stop-market order,  once triggered becomes a market order. As the US Financial Industry Regulatory Authority (FINRA) warns in its guidance for US equity markets, during volatile conditions such orders may be executed at prices significantly above or below the stop price. A price can also move briefly, trigger a stop and then return to its earlier level. 
 
 **Price can gap**. Markets sometimes jump from one level to another with a little or no trading in between, particularly when a release is very different from expectations. 
 
