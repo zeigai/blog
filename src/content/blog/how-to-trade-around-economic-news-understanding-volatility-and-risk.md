@@ -13,6 +13,11 @@ tags:
   - risk-management
 pubDate: 2026-12-08
 status: draft
+coverImage: /blog/Untitled (1200 x 630 px)-20.png
+coverImageAlt: >-
+  Economic calendar displaying key economic releases alongside an hourglass and
+  financial candlestick chart, illustrating market volatility and trading risks
+  arou
 imageSource: original
 imageApproved: true
 author: chloe
