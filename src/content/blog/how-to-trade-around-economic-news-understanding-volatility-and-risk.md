@@ -10,6 +10,7 @@ tags:
   - financial-markets
   - macroeconomics
   - trading-strategy
+  - risk-management
 pubDate: 2026-12-08
 status: draft
 imageSource: original
