@@ -47,4 +47,10 @@ Price can gap. Markets sometimes jump from one level to another with a little or
 
 What traders should consider 
 
-There is no single wight way to approach economic news. Some traders avoid the release entirely, others reduce their exposure, and some trade the reaction once the initial move settles. Whatever the approach, a few questions help.
+There is no single wight way to approach economic news. Some traders avoid the release entirely, others reduce their exposure, and some trade the reaction once the initial move settles. Whatever the approach, a few questions help. 
+
+Before the release: Do you know which announcements are scheduled for the instruments you hold? What is the consensus forecast, and how might the market react to a surprise in either direction? Is your position size appropriate if the price moves further than usual? 
+
+During the release: Are you prepared for wider spreads and the possibility that orders fill at a different price than planned? Would a limit order suit your plan better than a market order? While limit orders provide greater control over execution prices, they may not be filled. 
+
+After the release: Has the market's reaction held, or is it reversing as traders digest the details? Does the outcome change your view, or only the short-term noise?
