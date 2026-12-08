@@ -52,7 +52,7 @@ This is why a strong report can still send a market lower if investors expected 
 
 ## **What traders should consider**
 
-There is no single wight way to approach economic news. Some traders avoid the release entirely, others reduce their exposure, and some trade the reaction once the initial move settles. Whatever the approach, a few questions help. 
+There is no single right way to approach economic news. Some traders avoid the release entirely, others reduce their exposure, and some trade the reaction once the initial move settles. Whatever the approach, a few questions help. 
 
 **Before the release:** Do you know which announcements are scheduled for the instruments you hold? What is the consensus forecast, and how might the market react to a surprise in either direction? Is your position size appropriate if the price moves further than usual? 
 
