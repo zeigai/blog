@@ -8,6 +8,7 @@ tags:
   - economic-news
   - zeig-ai
   - financial-markets
+  - macroeconomics
 pubDate: 2026-12-08
 status: draft
 imageSource: original
