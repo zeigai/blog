@@ -14,7 +14,7 @@ tags:
   - technical-analysis
   - support-and-resistance
 pubDate: 2026-12-21
-status: draft
+status: published
 coverImage: /blog/Untitled (1200 x 630 px)-22.png
 coverImageAlt: >-
   Candlestick trading chart illustrating support and resistance zones, price
