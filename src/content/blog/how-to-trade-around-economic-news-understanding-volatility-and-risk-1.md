@@ -51,4 +51,14 @@ By reviewing performance across instruments, trading days and individual trades,
 
 Prepare orders with The Trader 
 
-The Trader helps turn analysis into a prepared order. It drafts an order ticket with the direction, entry, stop and order type, with position size set by risk. The trader reviews the ticket and decides whether to send it.
+The Trader helps turn analysis into a prepared order. It drafts an order ticket with the direction, entry, stop and order type, with position size set by risk. The trader reviews the ticket and decides whether to send it. 
+
+Explore your holdings with Portfolio Manager 
+
+Portfolio Manager is designed for brokers and their clients. It allows clients to review their equity holdings, access further information about the companies they own and see where their portfolio exposure is concentrated. The feature is currently available in demo mode within Zeig. 
+
+Putting it together: an example 
+
+Imagine a trader holding a view on gold ahead of major economic release. They ask Zeig whether gold's recent trend still looks intact and what could change it this week. 
+
+The orchestrator brings in the agents the question needs. The Analyst reads gold's chart structure, momentum and key levels. The Insider adds the relevant news and the sentiment around it. The trader receives once combined answer, rather than switching between separate research tools.
