@@ -72,3 +72,9 @@ The Analyst, Zeig's chart analysis AI agent, reads market structure, momentum an
 Scout complements this by identifying and analysis chart patterns across different instruments and timeframes. 
 
 Explore market structure and key price levels with Zeig at [zeig.ai](http://zeig.ai)
+
+The bottom line 
+
+Support and resistance show where buying and selling pressure has appeared before, and where it may appear again. Used as zones, checked on higher timeframes and combined with risk management, they help traders read the market more clearly. 
+
+Zeig provides market analysis tools and does not provide investment advice. Trading leveraged products carries a high risk of loss.
