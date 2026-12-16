@@ -56,4 +56,8 @@ During the release: Are you prepared for wider spreads and the possibility that 
 
 After the release: Has the market's reaction held, or is it reversing as traders digest the details? Does the outcome change your view, or only the short-term noise? 
 
-Where Zeig fits
+Where Zeig fits 
+
+The Insider, Zeig's news and sentiment AI agents, helps traders follow market-moving news through a live feed and understand how headlines and economic developments relate to the instruments they trade. Traders can ask questions in plain language, such as what a release means for a particular currency pair, and explore the context behind the move. Zeig provides, not investment advice, and every decision remains with the trader. 
+
+Explore market-moving news and the context behind economic announcements with Zeig at zeig.ai
