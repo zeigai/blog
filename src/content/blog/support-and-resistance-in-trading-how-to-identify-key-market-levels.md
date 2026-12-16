@@ -69,4 +69,6 @@ Where Zeig fits
 
 The Analyst, Zeig's chart analysis AI agent, reads market structure, momentum and key levels from the chart. Traders can ask questions in plain language, such as where support and resistance sit on a particular instrument or how those levels differ across timeframes. 
 
-Scout
+Scout complements this by identifying and analysis chart patterns across different instruments and timeframes. 
+
+Explore market structure and key price levels with Zeig at [zeig.ai](http://zeig.ai)
