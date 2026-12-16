@@ -9,6 +9,7 @@ tags:
   - market-analysis
   - forex-trading
   - economic-calendar
+  - risk-management
 pubDate: 2026-12-16
 status: draft
 imageSource: original
