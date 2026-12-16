@@ -47,4 +47,8 @@ Understand your trading performance with Risk Manager
 
 Risk Manager helps traders understand their trading performance and identify areas of risk. It brings together metrics such as profit and loss, win rate, profit factor and drawdown, helping traders explore what is driving their results. 
 
-By reviewing performance across instruments, trading days and individual trades, traders can develop a clearer understanding of their strengths, weaknesses and r
+By reviewing performance across instruments, trading days and individual trades, traders can develop a clearer understanding of their strengths, weaknesses and recurring behaviours. 
+
+Prepare orders with The Trader 
+
+The Trader helps turn analysis into a prepared order. It drafts an order ticket with the direction, entry, stop and order type, with position size set by risk. The trader reviews the ticket and decides whether to send it.
