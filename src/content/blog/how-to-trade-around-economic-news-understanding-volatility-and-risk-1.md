@@ -81,4 +81,6 @@ Research, news, charts patterns, performance analysis and reflection on your own
 
 The aim is not simply to provide more information, but to help traders develop a clearer understanding of the markets, their risk and their own trading behaviour. 
 
-To learn more, visit zeig.ai
+To learn more, visit [zeig.ai](https://zeig.ai/#product)
+
+Zeig provides market analysis tools and does not provide investment advice. Trading leveraged products carries a high risk of loss.
