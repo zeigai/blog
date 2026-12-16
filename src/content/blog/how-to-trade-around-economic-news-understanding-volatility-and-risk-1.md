@@ -22,4 +22,26 @@ Few moments in the trading week move markets as quickly as a major economic rele
 
 For traders, these moments create both opportunity and risk. Understanding why announcements move markets, and what tends to happen around them, can help traders decide how, or whether, to trade them. 
 
-Why economic news moves markets
+Why economic news moves markets 
+
+Economic data shapes expectations about growth, inflation and interest rates. Those expectations, in turn, influence currencies, bond yields, equity valuations and commodity prices. When new data changes the outlook, markets reprice, often very quickly. 
+
+The releases traders tend to watch most closely include inflation figures, employment reports, GDP data, purchasing manager's indices and central bank interest rate decisions. The exact impact depends on the market, the economic backdrop and what investors were already expecting. 
+
+It's the surprise that matters
+
+Markets often react not just to the reported figure itself, but to how it compares with expectations. Before most major releases, economists publish forecasts, and the consensus forecast is often already reflected in prices. 
+
+Research supports this. In a well-known study of US dollar exchange rates, Torben Andersen, Tim Bollerslev, Francis Diebold and Clara Vega found that announcement surprises, meaning the difference between expectations and the actual figure, produced sharp jumps in exchange rates. Releases that matched expectations had far less effect. Within the foreign exchange markets studied, the researches also found an asymmetric response: negative news surprises tended to have a greater impact than positive ones. 
+
+This is why a strong report can still send a market lower If investors expected something even stronger, and why the reaction can reverse once traders look beyond the headline figure to revisions and details. 
+
+What happens around release 
+
+Volatility can rise. Prices can move sharply in both directions within seconds, sometimes reversing an initial move once the details are digested. 
+
+Spreads can widen. Liquidity providers may reduce the size of their quotes, withdraw liquidity or widen the gap between buying and selling prices while uncertainty is high. This can increase the cost of entering and existing positions. 
+
+Orders may not fill where expected. A standard stop-market order, once triggered, becomes a market order. As the US Financial Industry Regulatory Authority ( FINRA) warns in its guidance for US equity markets, during volatile conditions such orders may be executed at prices significantly above or below the stop price. A price can also move briefly, trigger a stop and then return to its earlier level. 
+
+Prices can gap. Markets sometimes jump from one level to another with little or no trading in between, particularly when a release is very different from expectations.
