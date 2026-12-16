@@ -37,4 +37,14 @@ The Insider focuses on news and sentiment. it runs a live, market-moving news fe
 
 Discover market patterns with Scout 
 
-Scout helps traders identify chart pattern across different instruments and timeframes. It monitors completed candles and provides analysis of detected patterns, so traders don't need to scan every chart manually. Traders can also save patterns and set personal alerts.
+Scout helps traders identify chart pattern across different instruments and timeframes. It monitors completed candles and provides analysis of detected patterns, so traders don't need to scan every chart manually. Traders can also save patterns and set personal alerts. 
+
+Manage your mindset with The Psych 
+
+The Psych offers a space to review your sessions and discuss your trading behaviour and emotional state. Quick starts such as " Had a bad day", "Moving stops" and "Good session" make it easy to reflect on a difficult loss, a broken rule or a strong day. 
+
+Understand your trading performance with Risk Manager 
+
+Risk Manager helps traders understand their trading performance and identify areas of risk. It brings together metrics such as profit and loss, win rate, profit factor and drawdown, helping traders explore what is driving their results. 
+
+By reviewing performance across instruments, trading days and individual trades, traders can develop a clearer understanding of their strengths, weaknesses and r
