@@ -11,6 +11,7 @@ tags:
   - economic-calendar
   - risk-management
   - market-volatility
+  - news-trading
 pubDate: 2026-12-16
 status: draft
 imageSource: original
