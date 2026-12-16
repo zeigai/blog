@@ -1,17 +1,16 @@
 ---
-title: "How to Trade Around Economic News: Understanding Volatility and Risk"
+title: "From Market Research to Risk Analysis: What You Can Do With Zeig"
 description: >-
-  Learn how to trade around economic news, understand market volatility, manage
-  execution risks and prepare for major economic announcements with Zeig.
+  Discover how Zeig's AI agents bring together market research, chart analysis,
+  financial news, trading psychology and risk management in one platform.
 category: product
 tags:
   - zeig-ai
-  - market-analysis
-  - forex-trading
-  - economic-calendar
-  - risk-management
-  - market-volatility
-  - news-trading
+  - " ai-trading"
+  - ai-agents
+  - market-research
+  - financial-analysis
+  - trading-psychology
 pubDate: 2026-12-16
 status: draft
 imageSource: original
