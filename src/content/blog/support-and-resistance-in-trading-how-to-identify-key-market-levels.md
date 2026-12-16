@@ -59,4 +59,14 @@ Breakouts. When price moves decisively through a level, it can signal that the b
 
 Role reversal. A broken resistance level can become support, and broken support can become resistance, as market participants reassess their positions when price returns to the area. 
 
-False breaks. Price sometimes moves briefly through a level and then returns. Some traded wait for a candle to close beyond the level, or for a retest, before acting. However, neither approach guarantees that a breakout will hold.
+False breaks. Price sometimes moves briefly through a level and then returns. Some traded wait for a candle to close beyond the level, or for a retest, before acting. However, neither approach guarantees that a breakout will hold. 
+
+Common mistakes 
+
+Traders often draw too many lines, until every price look important. They treat levels as exact prices rather than zones, and they ignore the wider trend, buying at support in a market that is falling steadily. Most importantly, a level is not a reason to skip risk management: it can help decide where a trade idea is wrong, but it cannot guarantee the outcome. 
+
+Where Zeig fits
+
+The Analyst, Zeig's chart analysis AI agent, reads market structure, momentum and key levels from the chart. Traders can ask questions in plain language, such as where support and resistance sit on a particular instrument or how those levels differ across timeframes. 
+
+Scout
