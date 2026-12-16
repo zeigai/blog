@@ -13,6 +13,10 @@ tags:
   - trading-psychology
 pubDate: 2026-12-28
 status: draft
+coverImage: /blog/Untitled (1200 x 630 px)-21.png
+coverImageAlt: >-
+  Zeig AI article cover illustrating AI-powered market research, chart analysis,
+  trading tools and risk management through a conceptual trading dashboard.
 imageSource: original
 imageApproved: true
 author: chloe
