@@ -13,8 +13,13 @@ tags:
   - key-market-levels
   - technical-analysis
   - support-and-resistance
-pubDate: 2026-12-16
+pubDate: 2026-12-21
 status: draft
+coverImage: /blog/Untitled (1200 x 630 px)-22.png
+coverImageAlt: >-
+  Candlestick trading chart illustrating support and resistance zones, price
+  reactions and a breakout above resistance, highlighting key market levels in
+  technica
 imageSource: original
 imageApproved: true
 author: chloe
