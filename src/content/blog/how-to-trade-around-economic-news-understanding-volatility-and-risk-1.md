@@ -6,6 +6,9 @@ description: >-
 category: product
 tags:
   - zeig-ai
+  - market-analysis
+  - forex-trading
+  - economic-calendar
 pubDate: 2026-12-16
 status: draft
 imageSource: original
