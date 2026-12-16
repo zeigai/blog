@@ -37,4 +37,16 @@ In a study published by the Federal Reserve Bank of New York in 2000, economist 
 
 In later research published in the Journal of Finance in 2003, Osler examined stop-loss and take-profit orders at a large dealing bank. Take-profit orders clustered particularly strongly at round number, which could help explain why trends often pause there. Stop-loss orders clustered just beyond round numbers, which could help explain why moves sometimes accelerate once a level is crossed. 
 
-These studies focused on currency markets, but they illustrate a broader point: support and resistance reflect where orders and attention tend to gather.
+These studies focused on currency markets, but they illustrate a broader point: support and resistance reflect where orders and attention tend to gather. 
+
+How to identify key levels 
+
+Previous high and lows. The clearest levels are often where price has turned before. Repeated reactions around a level can make it more noticeable to traders, although repeated tests do not guarantee that it will continue to hold. 
+
+Round numbers. Prices such as 1.1000 on EUR/USD or 2,000 on gold often attract attention and orders, as the research above suggests. 
+
+Congestion areas. Where price has spent a long time moving sideways, many traders have positions or memories at those prices. These areas can act as support or resistance when price returns. 
+
+Higher timeframes. Levels visible on daily or weekly charts can provide a broader perspective on market structure than those on shorter timeframes. Starting with the higher timeframe can help traders distinguish broader market levels from short-term price movements. 
+
+Trendlines and loving ave
