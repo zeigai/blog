@@ -49,4 +49,14 @@ Congestion areas. Where price has spent a long time moving sideways, many trader
 
 Higher timeframes. Levels visible on daily or weekly charts can provide a broader perspective on market structure than those on shorter timeframes. Starting with the higher timeframe can help traders distinguish broader market levels from short-term price movements. 
 
-Trendlines and loving ave
+Trendlines and moving averages. In trending markets, some traders also treat rising or falling trendines and widely followed moving averages as dynamic support or resistance. 
+
+How to interpret them 
+
+Bounces. When price approaches a level and reverses, the level is holding. 
+
+Breakouts. When price moves decisively through a level, it can signal that the balance has shifted. Moves after a breakout can be fast, particularly is many stop orders sit just beyond the level. 
+
+Role reversal. A broken resistance level can become support, and broken support can become resistance, as market participants reassess their positions when price returns to the area. 
+
+False breaks. Price sometimes moves briefly through a level and then returns. Some traded wait for a candle to close beyond the level, or for a retest, before acting. However, neither approach guarantees that a breakout will hold.
