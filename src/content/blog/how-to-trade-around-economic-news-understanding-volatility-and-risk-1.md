@@ -10,6 +10,7 @@ tags:
   - forex-trading
   - economic-calendar
   - risk-management
+  - market-volatility
 pubDate: 2026-12-16
 status: draft
 imageSource: original
