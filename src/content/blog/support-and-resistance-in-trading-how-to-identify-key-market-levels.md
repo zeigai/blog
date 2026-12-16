@@ -6,6 +6,13 @@ description: >-
 category: market-analysis
 tags:
   - zeig-ai
+  - risk-management
+  - breakout-trading
+  - chart-patterns
+  - market-structure
+  - key-market-levels
+  - technical-analysis
+  - support-and-resistance
 pubDate: 2026-12-16
 status: draft
 imageSource: original
