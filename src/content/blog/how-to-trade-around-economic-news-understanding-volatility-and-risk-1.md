@@ -11,7 +11,7 @@ tags:
   - market-research
   - financial-analysis
   - trading-psychology
-pubDate: 2026-12-28
+pubDate: 2026-12-16
 status: published
 coverImage: /blog/Untitled (1200 x 630 px)-21.png
 coverImageAlt: >-
