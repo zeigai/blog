@@ -60,4 +60,12 @@ Where Zeig fits
 
 The Insider, Zeig's news and sentiment AI agents, helps traders follow market-moving news through a live feed and understand how headlines and economic developments relate to the instruments they trade. Traders can ask questions in plain language, such as what a release means for a particular currency pair, and explore the context behind the move. Zeig provides, not investment advice, and every decision remains with the trader. 
 
-Explore market-moving news and the context behind economic announcements with Zeig at zeig.ai
+Explore market-moving news and the context behind economic announcements with Zeig at [zeig.ai](https://zeig.ai)
+
+The bottom line 
+
+Economic announcements can move markets faster than almost anything else, and the reaction depends less on the number itself than on how it compares with expectations. Around these moments, volatility can rise, spreads can widen and orders may not fill where planned.
+
+Trading around economic news is not about predicting the figure. It is about understanding the risk, planning in advance and deciding deliberately whether, and how, to take part. 
+
+Zeig provides market analysis tools and does not provide investment advice. Trading leveraged products carries a high risk of loss.
