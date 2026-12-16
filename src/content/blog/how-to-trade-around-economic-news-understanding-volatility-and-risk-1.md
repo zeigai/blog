@@ -61,4 +61,24 @@ Putting it together: an example
 
 Imagine a trader holding a view on gold ahead of major economic release. They ask Zeig whether gold's recent trend still looks intact and what could change it this week. 
 
-The orchestrator brings in the agents the question needs. The Analyst reads gold's chart structure, momentum and key levels. The Insider adds the relevant news and the sentiment around it. The trader receives once combined answer, rather than switching between separate research tools.
+The orchestrator brings in the agents the question needs. The Analyst reads gold's chart structure, momentum and key levels. The Insider adds the relevant news and the sentiment around it. The trader receives once combined answer, rather than switching between separate research tools. 
+
+What's in development 
+
+Two further agents are in development: 
+
+The Quant is a strategy builder designed to turn a trading idea discussed in conversation into clear, readable rules. 
+
+Autopilot is being developed to run Zeig's analysis and manage trades automatically, with risk management built into the process. 
+
+Analysis, not advice 
+
+Zeig is designed to help traders understand markets and their own behaviour more clearly. It provides analysis, not investment advice, and every trading decision remains with the trader. As with any AI-powered research tool, its outputs may contain inaccuracies and should be independently verified before making trading decisions. 
+
+The bottom line 
+
+Research, news, charts patterns, performance analysis and reflection on your own trading are usually spread across different tools. Zeig brings them into one place, with a team of AI agents that work together to give you one clear answer. 
+
+The aim is not simply to provide more information, but to help traders develop a clearer understanding of the markets, their risk and their own trading behaviour. 
+
+To learn more, visit zeig.ai
