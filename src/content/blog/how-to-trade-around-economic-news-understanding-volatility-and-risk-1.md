@@ -12,7 +12,7 @@ tags:
   - financial-analysis
   - trading-psychology
 pubDate: 2026-12-28
-status: draft
+status: published
 coverImage: /blog/Untitled (1200 x 630 px)-21.png
 coverImageAlt: >-
   Zeig AI article cover illustrating AI-powered market research, chart analysis,
