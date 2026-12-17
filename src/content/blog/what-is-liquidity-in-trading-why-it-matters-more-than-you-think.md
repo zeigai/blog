@@ -58,4 +58,16 @@ Instruments. Major currency pairs, widely traded large-cap stocks and popular in
 
 Events. Around major economic announcements, some liquidity providers reduce their quotes or step back until the outcome is clear, which can. widen spreads and increase slippage. 
 
-Holidays and quiet periods. When many participants are away, such as during public holidays or around the end of the year, trading activity can fall and markets can become thinner.
+Holidays and quiet periods. When many participants are away, such as during public holidays or around the end of the year, trading activity can fall and markets can become thinner. 
+
+What traders can consider 
+
+Checking the spread before trading, knowing when the instruments you trade are most and least active, and being aware of scheduled events can all help traders understand the execution conditions they face. 
+
+Where Zeig fits 
+
+The Insider, Zeig's news and sentiment AI agent, helps traders follow market-moving news and scheduled economic events through its live feed and economic calendar. 
+
+By understanding when important announcements are approaching and what is driving market activity, traders can better understand the conditions that may affect volatility, spreads and trade execution. 
+
+The bottom line
