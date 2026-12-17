@@ -36,4 +36,26 @@ In many financial markets, two prices are quoted. The bid is the highest availab
 
 When buying or selling immediately at the available market prices, traders generally buy at the ask and sell at the bid. The spread therefore represents an implicit trading cost, separate from any commission. 
 
-In liquid markets, with many competing buyers and sellers, spreads tend to be narrow. In less liquid markets, or at quieter times, they tend to be wider.
+In liquid markets, with many competing buyers and sellers, spreads tend to be narrow. In less liquid markets, or at quieter times, they tend to be wider. 
+
+Market depth 
+
+The spread only the best available prices. Market depth describes how much volume is available at and around those prides. A market can show a narrow spread but have little volume behind it, so a larger order may be filled across several price levels at progressively worse prices. 
+
+Slippage: when the price you get differs from the price you saw 
+
+Slippage is the difference between the price a trader expects and the price at which the order is actually filled. This happens when prices move before the order is executed, or when there is not enough volume at the expected price. 
+
+Slippage can work in either direction, but it can become more pronounced when liquidity is thin or prices are moving quickly. As FINRA explains in its guidance for US securities markets, market orders may be executed at a different price from the one originally quoted, particularly in fast-moving markets. Standard stop-market orders, once triggered, become market orders and carry the same execution risk. 
+
+Limit orders give more control over price, because they will only be filled at the specified price or better. The trade-off is that they may not be filled at all. 
+
+When liquidity changes 
+
+Trading sessions. In FX, liquidity tends to be higher when a major financial centres are open, particularly when trading sessions overlap. It can be thinner during periods of lower market activity. 
+
+Instruments. Major currency pairs, widely traded large-cap stocks and popular instruments tracking major indices generally have greater liquidity than less actively traded currency pairs, smaller company shares or niche instruments. However, liquidity also depends on market conditions and the trading venue. 
+
+Events. Around major economic announcements, some liquidity providers reduce their quotes or step back until the outcome is clear, which can. widen spreads and increase slippage. 
+
+Holidays and quiet periods. When many participants are away, such as during public holidays or around the end of the year, trading activity can fall and markets can become thinner.
