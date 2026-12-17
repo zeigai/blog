@@ -13,7 +13,7 @@ tags:
   - liquidity
   - market-liquidity
 pubDate: 2026-12-28
-status: draft
+status: published
 coverImage: /blog/Understanding Liquidity in Trading-2.png
 coverImageAlt: >-
   Laptop displaying an illustrative trading chart, bid-ask prices and market
