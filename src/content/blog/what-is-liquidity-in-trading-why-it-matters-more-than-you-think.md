@@ -11,6 +11,7 @@ tags:
   - " forex-trading"
   - trade-execution
   - liquidity
+  - market-liquidity
 pubDate: 2026-12-17
 status: draft
 imageSource: original
