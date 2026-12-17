@@ -12,8 +12,13 @@ tags:
   - trade-execution
   - liquidity
   - market-liquidity
-pubDate: 2026-12-17
+pubDate: 2026-12-28
 status: draft
+coverImage: /blog/Understanding Liquidity in Trading-2.png
+coverImageAlt: >-
+  Laptop displaying an illustrative trading chart, bid-ask prices and market
+  depth, highlighting the relationship between market liquidity and trading
+  spreads.
 imageSource: original
 imageApproved: true
 author: chloe
