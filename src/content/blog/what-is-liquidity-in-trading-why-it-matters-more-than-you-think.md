@@ -70,4 +70,14 @@ The Insider, Zeig's news and sentiment AI agent, helps traders follow market-mov
 
 By understanding when important announcements are approaching and what is driving market activity, traders can better understand the conditions that may affect volatility, spreads and trade execution. 
 
-The bottom line
+The bottom line 
+
+Liquidity shapes the cost and quality of every trade through spreads, depth and slippage, and it changes with the time of day, the instruments and market conditions. Understanding it will not predict where price goes next, but it shows what a trade may really cost. 
+
+*Zeig provides market analysis tools and does not provide investment advice. Trading leveraged products carries a high risk of loss.* 
+
+## Sources
+
+- Bank for International Settlements, [Global FX markets when hedging takes centre stage](https://www.bis.org/publications/global-fx-markets-when-hedging-takes-centre-stage), BIS Quarterly Review, December 2025
+- U.S. Securities and Exchange Commission, [Spread](https://www.sec.gov/answers/spread.htm)
+- FINRA, [Order Types](https://www.finra.org/investors/investing/investment-products/stocks/order-types)
